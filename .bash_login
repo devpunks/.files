@@ -3312,6 +3312,7 @@ function generate () { exist "$1" || return
 function check () {
   echo Checking "$*"
 
+  # TODO: use `bash -n` to check shellscript for syntax errors.
   for script in "$@"; do
     echo ; echo " 🎯 $( realpath "$script" )"
     exist "$( realpath "$script" )" || continue
